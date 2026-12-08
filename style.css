@@ -1,0 +1,32 @@
+h1 {
+text-align:center;
+color:red;
+background-color:orange;
+font-size:30px;
+text-style:italic;
+}
+
+img {
+border:3px dotted red;
+}
+
+a {
+  font-size:30px;
+  text-style:italic;
+}
+
+.drug {
+  border:3px dotted red;
+}
+
+.drug:hover {
+  border:5px doudle green;
+  border-radius:20%;
+}
+
+img:hover;{
+  
+border:5px double red;
+ border-radius:20%;
+}
+
